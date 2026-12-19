@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14.1A9.4 9.4 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M7 13C10 6 15 3 21 3c0 6-3 11-10 14Zm2-4H5L2 13h5m8 2v4l-4 3v-5M7 17c-3-1-4 2-4 4 2 0 5-1 4-4Z"/><circle cx="15" cy="9" r="1.6"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M3 6h3m4 0h11M3 12h11m4 0h3M3 18h5m4 0h9"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9ZM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M3 7h17l-4-4m5 14H4l4 4"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M2 10 22 2l-8 20-3-9Zm9 3L22 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M12 2 3 6c0 10 3 13 9 16 6-3 9-6 9-16ZM8 12l3 3 5-6"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M2 6 9 3l6 3 7-3v15l-7 3-6-3-7 3ZM9 3v15m6 3V6"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21q0-6 7-6t7 6M16 4q6 4 0 8m2 4q4 1 4 5"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7 12 2l9 5v10l-9 5-9-5Zm0 0 9 5 9-5m-9 5v10M8 5l9 5"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="m3 21 3-13 9-3 4 4-3 9Zm0 0 7-7m4-10 2-2 6 6-2 2"/><circle cx="11" cy="13" r="2"/></symbol>
+</svg>

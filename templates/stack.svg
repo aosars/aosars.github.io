@@ -1,0 +1,85 @@
+<svg class="stack" viewBox="0 0 620 380" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blue" x2=".86" y2="1">
+      <stop stop-color="#729bff"/><stop offset=".5" stop-color="#316dff"/><stop offset="1" stop-color="#1046f5"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#407cff"/><stop offset=".46" stop-color="#124df2"/>
+      <stop offset=".5" stop-color="#4186ff"/><stop offset=".54" stop-color="#0d40e1"/>
+      <stop offset="1" stop-color="#002dbb"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".75" y2="1">
+      <stop stop-color="#faffff"/><stop offset=".55" stop-color="#97caff"/>
+      <stop offset=".87" stop-color="#e6f6ff"/><stop offset="1" stop-color="#adceff"/>
+    </linearGradient>
+    <linearGradient id="ice">
+      <stop stop-color="#a4d5ff"/><stop offset=".46" stop-color="#529afa"/>
+      <stop offset=".5" stop-color="#dcf8ff"/><stop offset=".55" stop-color="#2372f4"/>
+      <stop offset="1" stop-color="#7fcaff"/>
+    </linearGradient>
+    <linearGradient id="mint" x2="1" y2=".65">
+      <stop stop-color="#bcfff6"/><stop offset=".5" stop-color="#08d5bc"/>
+      <stop offset="1" stop-color="#79f7f2"/>
+    </linearGradient>
+    <linearGradient id="teal">
+      <stop stop-color="#54ede1"/><stop offset=".47" stop-color="#00c3b6"/>
+      <stop offset=".5" stop-color="#8efffb"/><stop offset=".55" stop-color="#00a89c"/>
+      <stop offset="1" stop-color="#00cdb8"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <path id="tile" d="M-132 -10 -16 -73 Q0 -81 16 -73 L132 -10 Q149 0 132 10 L16 73 Q0 81 -16 73 L-132 10 Q-149 0 -132 -10Z"/>
+    <path id="side" d="M-140.5 0v13q0 5 8.5 10L-16 86Q0 94 16 86L132 23q8.5 -5 8.5 -10V0Z"/>
+    <g id="via">
+      <circle r="7" fill="currentColor" opacity=".13"/>
+      <circle r="3.5" fill="currentColor" stroke="var(--hero)" stroke-width="1.4"/>
+    </g>
+    <g id="circuit" fill="none" stroke-linecap="round">
+      <g stroke="currentColor" stroke-width="1.15" opacity=".58">
+        <path d="M-85 -44 -172 -91h-53l-40 -22"/>
+        <path d="M-105 -32 -185 -75h-59"/>
+        <path d="M-119 -20 -169 -47h-73l-55 -30"/>
+        <path d="M-107 20 -179 -19h-91"/>
+        <path d="M-84 46 -190 104h-58"/>
+        <path d="M-104 34 -203 88h-68l-51 28"/>
+        <path d="M-121 22 -204 67h-31"/>
+        <path d="M-71 59 -188 123h-33l-23 13"/>
+      </g>
+      <use href="#via" x="-265" y="-113"/><use href="#via" x="-244" y="-75"/>
+      <use href="#via" x="-270" y="-19"/><use href="#via" x="-248" y="104"/>
+      <use href="#via" x="-235" y="67"/><use href="#via" x="-244" y="136"/>
+    </g>
+    <path id="plus" d="M-5 0H5M0 -5V5" stroke="currentColor" stroke-width="1.4"/>
+  </defs>
+  <g transform="translate(320 189)" color="#508afa">
+    <g opacity=".5" fill="none" stroke="currentColor" stroke-width=".85" stroke-dasharray="4 5">
+      <path d="M-307 126 82 -85 237 -169M-263 -136 264 150M-231 158 302 -131M-277 -94 196 162"/>
+      <path d="M-141 -95v180M141 -95v180M0 -173v346"/>
+    </g>
+    <use href="#circuit" transform="translate(0 7)"/>
+    <use href="#circuit" transform="translate(0 -8) scale(-1 1)" color="#14bcb6"/>
+    <use href="#plus" x="-171" y="-118"/><use href="#plus" x="122" y="-134"/>
+    <use href="#plus" x="-96" y="137" color="#0ab9ad"/><use href="#plus" x="192" y="74"/>
+    <use href="#tile" y="92" fill="#2566de" opacity=".23" filter="url(#blur)"/>
+    <g transform="translate(0 55)">
+      <use href="#side" fill="url(#teal)"/>
+      <use href="#tile" fill="url(#mint)" stroke="#baffff" stroke-width="1.6"/>
+      <use href="#tile" transform="scale(.9)" fill="none" stroke="#edffff" opacity=".7"/>
+      <use href="#tile" y="-9" transform="scale(.85)" fill="#067ccc" opacity=".48" filter="url(#blur)"/>
+    </g>
+    <g transform="translate(0 -5)">
+      <use href="#side" fill="url(#ice)"/>
+      <use href="#tile" fill="url(#glass)" stroke="white" stroke-width="1.8"/>
+      <use href="#tile" transform="scale(.9)" fill="none" stroke="white"/>
+      <use href="#tile" y="-9" transform="scale(.87)" fill="#1554ee" opacity=".65" filter="url(#blur)"/>
+    </g>
+    <g transform="translate(0 -66)">
+      <use href="#side" fill="url(#edge)"/>
+      <use href="#tile" fill="url(#blue)" stroke="#91c4ff" stroke-width="1.4"/>
+      <use href="#tile" transform="scale(.94)" fill="none" stroke="#c3e4ff" opacity=".48"/>
+      <image href="/assets/brand/aosar-mark-white.svg" x="-80" y="-66" width="160" height="120"
+             transform="matrix(.74 .4 -.74 .4 0 0)"/>
+    </g>
+  </g>
+</svg>

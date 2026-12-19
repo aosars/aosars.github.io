@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title · Automotive Open Software Architecture</title>
+  <meta name="description" content="$intro">
+  <link rel="alternate" hreflang="en" href="/">
+  <link rel="alternate" hreflang="zh-CN" href="/zh/">
+  <link rel="icon" href="/assets/brand/aosar-mark-color.svg">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+</head>
+<body>
+  $icons
+  <a class="skip" href="#main">$skip</a>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="$current" aria-label="AOSAR">
+        <img src="/assets/brand/aosar-color.svg" alt="AOSAR" width="135" height="25">
+        <img src="/assets/brand/aosar-dark.svg" alt="AOSAR" width="135" height="25">
+      </a>
+      <nav aria-label="$nav">
+        <a aria-current="page" href="$current">$docs</a>
+        <a href="$roadmap_url">$roadmap</a>
+        <a href="$contribute_url">$contribute</a>
+      </nav>
+      <div class="tools">
+        <a lang="$other_lang" hreflang="$other_lang" href="$other"><svg class="icon"><use href="#i-globe"/></svg>$language</a>
+        <button id="theme" hidden aria-label="$theme" title="$theme">
+          <svg class="icon"><use href="#i-moon"/></svg>
+        </button>
+        <a class="github" href="https://github.com/aosars" aria-label="GitHub">
+          <img src="/assets/github/GitHub_Invertocat_Black.svg" alt="" width="23">
+          <img src="/assets/github/GitHub_Invertocat_White.svg" alt="" width="23">
+        </a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div class="copy">
+          <h1>AOSAR <span>$docs</span></h1>
+          <p>$intro</p>
+          <button class="search" hidden aria-haspopup="dialog" aria-keyshortcuts="Control+k Meta+k">
+            <svg class="icon"><use href="#i-search"/></svg>$search<kbd>Ctrl K</kbd>
+          </button>
+        </div>
+        $art
+      </div>
+    </div>
+    <div class="wrap content">
+      <section>
+        <h2>$browse</h2>
+        <div class="cards">$cards</div>
+      </section>
+      <div class="columns">
+        <section><h2>$reference</h2>$links</section>
+        <section><h2>$project</h2>$resources</section>
+      </div>
+    </div>
+    <details class="wrap extra"><summary>$more</summary><div>$topics</div></details>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Automotive Open Software Architecture</span>
+      <a href="https://github.com/aosars/aosars.github.io">$source <svg class="icon"><use href="#i-external"/></svg></a>
+    </div>
+  </footer>
+  <dialog aria-label="$search">
+    <form method="dialog">
+      <svg class="icon"><use href="#i-search"/></svg>
+      <input type="search" aria-label="$search" placeholder="$search" autofocus autocomplete="off">
+      <button aria-label="$close"><svg class="icon"><use href="#i-close"/></svg></button>
+    </form>
+    <div id="results"></div>
+    <p role="status" hidden>$empty</p>
+  </dialog>
+</body>
+</html>
