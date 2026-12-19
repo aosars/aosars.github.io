@@ -1,0 +1,4 @@
+scope,source,revision,license,evidence,review
+ci,https://github.com/actions/checkout,v7,MIT,https://github.com/actions/checkout/tree/v7,
+ci,https://github.com/actions/deploy-pages,v5,MIT,https://github.com/actions/deploy-pages/tree/v5,
+ci,https://github.com/actions/upload-pages-artifact,v5,MIT,https://github.com/actions/upload-pages-artifact/tree/v5,
