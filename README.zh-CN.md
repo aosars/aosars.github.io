@@ -7,7 +7,7 @@
 
 <p align="center">Automotive Open Software Architecture（汽车开放软件架构）</p>
 
-[English](README.md) · 简体中文
+[English](README.md) | 简体中文
 
 本仓库构建 AOSAR 文档门户，提供英文（`/`）和简体中文（`/zh/`）两个入口。
 门户链接到 [Classic 文档][classic]和[主项目][project]，各项目独立发布自己的文档。

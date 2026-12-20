@@ -7,7 +7,7 @@
 
 <p align="center">Automotive Open Software Architecture</p>
 
-English · [简体中文](README.zh-CN.md)
+English | [简体中文](README.zh-CN.md)
 
 This repository builds the AOSAR documentation portal in English (`/`)
 and Simplified Chinese (`/zh/`). It links to [Classic][classic] and the
